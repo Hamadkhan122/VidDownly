@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orange_primary">#FF6B35</color>
+    <color name="orange_dark">#E55A25</color>
+    <color name="orange_light">#FF8C5A</color>
+    <color name="yellow_button">#FFB800</color>
+    <color name="white">#FFFFFF</color>
+    <!-- Page background = WHITE, Cards = #F5F5F5 (exact figma) -->
+    <color name="background_gray">#FFFFFF</color>
+    <color name="card_background">#F5F5F5</color>
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_gray">#888888</color>
+    <color name="divider_color">#E0E0E0</color>
+    <color name="toggle_on">#FF6B35</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.VidDownly" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryDark">@color/orange_dark</item>
+        <item name="colorAccent">@color/orange_primary</item>
+        <item name="android:windowBackground">@color/background_gray</item>
+    </style>
+
+    <style name="OrangeSwitch" parent="Widget.AppCompat.CompoundButton.Switch">
+        <item name="colorControlActivated">@color/orange_primary</item>
+        <item name="colorSwitchThumbNormal">#CCCCCC</item>
+        <item name="android:colorForeground">#CCCCCC</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">VidDownly</string>
+    <string name="settings">Settings</string>
+    <string name="remove_ads">Remove Ads</string>
+    <string name="enjoy_premium">Enjoy premium features</string>
+    <string name="upgrade_now">Upgrade Now</string>
+    <string name="general">General</string>
+    <string name="app_language">App Language</string>
+    <string name="app_language_sub">Customize to your regional languages.</string>
+    <string name="share_app">Share the App</string>
+    <string name="share_app_sub">Tell your friends about Askara AI.</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_sub">Read our Privacy Policy Document.</string>
+    <string name="incognito_mode">Incognito Mode</string>
+    <string name="customized_websites">Customized Websites</string>
+    <string name="download">Download</string>
+    <string name="download_wifi">Download with Wi-Fi Only</string>
+    <string name="storage_location">Storage Location</string>
+    <string name="storage_path">/storage/emulated/Downloads/video</string>
+    <string name="browser">Browser</string>
+    <string name="websites">Websites</string>
+    <string name="search_engine">Search Engine</string>
+    <string name="google">Google</string>
+</resources>
